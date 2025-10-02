@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <string name="add_quote_button_description">Add a new quote</string>
+    <string name="quote_hint">Quote text goes here…</string>
+    <string name="author_hint">Author</string>
+    <string name="add_button_text">Add</string>
+</resources>
